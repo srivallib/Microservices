@@ -1,0 +1,8 @@
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/AuthServiceApplication.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/config/SecurityConfig.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/controller/AuthController.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/dto/AuthRequest.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/dto/AuthResponse.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/entity/BankUser.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/repository/BankUserRepository.java
+/Users/svbattina/Desktop/Microservices/auth-service/src/main/java/com/bank/auth/service/AuthService.java

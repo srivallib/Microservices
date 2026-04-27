@@ -1,0 +1,8 @@
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/PayeeServiceApplication.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/config/SecurityConfig.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/controller/PayeeController.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/dto/PayeeRequest.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/dto/PayeeResponse.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/entity/Payee.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/repository/PayeeRepository.java
+/Users/svbattina/Desktop/Microservices/payee-service/src/main/java/com/bank/payee/service/PayeeService.java
